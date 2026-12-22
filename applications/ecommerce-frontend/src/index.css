@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Noto Sans Bengali is self-hosted (see main.jsx) and also covers Latin text,
+   so English and Bengali look consistent everywhere. */
+@theme {
+  --font-sans: "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+}
+/* brand-colors */
+a[href="/"]:not(footer a) img + * > :first-child { color: #FFFFFF !important; }
+a[href="/"]:not(footer a) img + * > :last-child { color: #000000 !important; }
+/* end */
